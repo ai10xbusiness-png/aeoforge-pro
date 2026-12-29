@@ -1,5 +1,7 @@
 # AEOForge Pro — AI SEO AEO Skill System
 
+
+
 **ChatGPT is recommending your competitor — and maybe misquoting your price.** AEOForge Pro by AI10X Business catches it with dated proof and fixes it in impact order.
 
 ## Free basic (start here, ~10%)
@@ -39,3 +41,8 @@ ai10xbusiness@gmail.com
 3. For the full system, buy it from the store links above (Ballwool https://ballwool.com/shops/ROOMREWRITE or Gumroad https://ansariverse6.gumroad.com), then load the SKILL.md skill into your AI assistant.
 4. Run the audit, competitor, schema, content and monitoring workflows in order, and re-check the same prompts after each fix.
 5. Support: ai10xbusiness@gmail.com
+
+
+## Get Full Version
+
+[![Get Full Version](https://img.shields.io/badge/Get%20Full%20Version-Ballwool-brightgreen?style=for-the-badge)](https://ballwool.com/products/572366?1p=1PAFB0C9)
