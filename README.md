@@ -30,3 +30,12 @@ Keywords: SEO audit, AEO, GEO, AI search visibility, schema markup, entity SEO, 
 
 ## Support
 ai10xbusiness@gmail.com
+
+
+## How to Use
+
+1. Start with the free basic above: run the 3 prompts in ChatGPT, Gemini, Claude and Perplexity and log the dated answers.
+2. Fix the first-screen gaps the log shows — who you are, what you sell, where, and proof.
+3. For the full system, buy it from the store links above (Ballwool https://ballwool.com/shops/ROOMREWRITE or Gumroad https://ansariverse6.gumroad.com), then load the SKILL.md skill into your AI assistant.
+4. Run the audit, competitor, schema, content and monitoring workflows in order, and re-check the same prompts after each fix.
+5. Support: ai10xbusiness@gmail.com
