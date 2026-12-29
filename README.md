@@ -22,3 +22,11 @@ Founding price $59 — price rises after first reviews. Store links are in the l
 No guarantee of rankings, traffic, revenue or AI citations. Measure, fix, retest. 14-day refund if files don't open or aren't as described.
 
 Keywords: SEO audit, AEO, GEO, AI search visibility, schema markup, entity SEO, blog cluster, misquote audit, competitor displacement, ChatGPT citations, Gemini, Claude, Perplexity.
+
+## Get it
+- Gumroad: https://ansariverse6.gumroad.com
+- Payhip: https://payhip.com/AI10XBUSINESS
+- Ballwool: https://ballwool.com/shops/ROOMREWRITE
+
+## Support
+ai10xbusiness@gmail.com
